@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Loan & EMI Planner — Credit Samadhaan Assignment
 
 A production-ready, responsive Loan & EMI Planner web application built with **React.js** and **Vite**. Designed for accurate reducing-balance EMI calculations, extra monthly prepayment modeling, full amortization schedules with CSV export, side-by-side scenario comparison, strict input validation, and Indian Rupee (`₹`) formatting.
@@ -130,3 +131,7 @@ npm run preview
 ## Disclaimer
 
 Estimates are illustrative and subject to lender terms, interest rates, and applicable charges.
+=======
+# EMI-Calculator
+EMI Calculator
+>>>>>>> 6c586f8f0931cd7b16e2dadf8a5ee589ad90610a
